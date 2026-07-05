@@ -1,0 +1,8 @@
+.env
+tmp/
+__pycache__/
+*.pyc
+models/*_verificado.ifc
+node_modules/
+.venv/
+venv/
