@@ -1,6 +1,6 @@
 # Agente de Conformidade de Portas (IFC + Agno + ifcopenshell)
 
-Trabalho da unidade curricular de Agentes de IA — Master AECO, Zigurat Institute of Technology.
+Trabalho indivídual da unidade curricular "Construção de um agente de IA para IFC" — Master de IA no sector AECO, Zigurat Institute of Technology.
 
 ## Objectivo
 
